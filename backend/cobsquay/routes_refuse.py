@@ -21,5 +21,7 @@ def list_refuse(_user=Depends(require_user)):
 
 
 @router.post("/probe")
-def probe(body: RefuseProbeBody, _user=Depends(require_user)):
-    return _svc.ingest_probe(body.frame_hex, source=body.source)
+def probe(body: RefuseProbeBody, user=Depends(require_user)):
+    return _svc.ingest_probe(
+        body.frame_hex, source=body.source, actor=user["username"]
+    )

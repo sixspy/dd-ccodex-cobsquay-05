@@ -435,3 +435,163 @@ tbody tr:nth-child(even) {
   padding-left: 1.1rem;
   line-height: 1.55;
 }
+
+/* ===== cobsquay-05 刀5：裸END未转义 · 乙路径工作流 ===== */
+.mission-tag {
+  color: var(--warn);
+  border-top: 1px dashed var(--border);
+  padding-top: 0.6rem;
+}
+
+.mode-toggle {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  margin: 0.9rem 0 1rem;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  flex-wrap: wrap;
+}
+
+.mode-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.86rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.mode-btn.active {
+  color: #04101a;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+}
+
+.cut5-workflow {
+  margin-top: 0.5rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.cut5-banner {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: 0.85rem 1rem;
+  margin: 0.75rem 0;
+  background: var(--panel-2);
+}
+
+.cut5-banner.is-draft {
+  border-color: rgba(251, 191, 36, 0.45);
+  background: rgba(251, 191, 36, 0.06);
+}
+
+.cut5-banner.is-repaired {
+  border-color: rgba(74, 222, 128, 0.4);
+  background: rgba(74, 222, 128, 0.06);
+}
+
+.cut5-banner-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.cut5-code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #04101a;
+  background: linear-gradient(135deg, var(--warn), #f59e0b);
+  border-radius: 6px;
+  padding: 0.15rem 0.5rem;
+}
+
+.is-repaired .cut5-code {
+  background: linear-gradient(135deg, var(--ok), #22c55e);
+}
+
+.cut5-kv {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin-top: 0.55rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.cut5-kv b {
+  color: var(--text);
+}
+
+.cut5-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.cut5-seq {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.seg-chip {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.75rem;
+  background: rgba(74, 222, 128, 0.12);
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  color: var(--ok);
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+}
+
+.seg-table {
+  margin-top: 0.5rem;
+  font-size: 0.82rem;
+}
+
+.seg-table th,
+.seg-table td {
+  padding: 0.35rem 0.4rem;
+}
+
+.text-ok {
+  color: var(--ok) !important;
+}
+
+.text-bad {
+  color: var(--bad) !important;
+}
+
+button.compact {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.8rem;
+  border-radius: 8px;
+}
+
+.inline-label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.inline-label input {
+  width: 9rem;
+}
+
+button.cut5-btn {
+  border-color: rgba(56, 189, 248, 0.55);
+  color: var(--accent);
+  background: rgba(56, 189, 248, 0.08);
+  border-style: solid;
+}

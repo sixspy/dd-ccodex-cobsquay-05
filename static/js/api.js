@@ -98,5 +98,21 @@
     cutProbe(id, body) {
       return request("/api/cuts/" + id + "/probe", { method: "POST", body: body || {} });
     },
+    cut5Sample() {
+      return request("/api/cuts/5/sample");
+    },
+    cut5State(incidentId) {
+      const q = incidentId ? "?incident_id=" + encodeURIComponent(incidentId) : "";
+      return request("/api/cuts/5/state" + q);
+    },
+    cut5Incidents() {
+      return request("/api/cuts/5/incidents");
+    },
+    cut5Intake(body) {
+      return request("/api/cuts/5/intake", { method: "POST", body: body });
+    },
+    cut5Repair(body) {
+      return request("/api/cuts/5/repair", { method: "POST", body: body || {} });
+    },
   };
 })();

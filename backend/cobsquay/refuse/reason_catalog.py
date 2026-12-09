@@ -4,6 +4,7 @@ from __future__ import annotations
 
 REASONS: dict[str, dict[str, str]] = {
     "decode_fail": {"label": "解码失败", "severity": "high"},
+    "embedded_end_unescaped": {"label": "内嵌END未转义", "severity": "high"},
     "missing_leading_end": {"label": "缺起始END", "severity": "high"},
     "missing_trailing_end": {"label": "缺结束END", "severity": "high"},
     "esc_truncated": {"label": "ESC半截", "severity": "medium"},

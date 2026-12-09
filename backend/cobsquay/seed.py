@@ -131,6 +131,8 @@ def run_seed(force: bool = False) -> dict[str, Any]:
                 DELETE FROM refuse_frames;
                 DELETE FROM lineperf_samples;
                 DELETE FROM hoist_audit;
+                DELETE FROM cut5_incidents;
+                DELETE FROM berth_sequence;
                 """
             )
         seed_users(conn)
